@@ -40,7 +40,7 @@ export default function Home() {
             </p>
             <div className="flex gap-4">
               <a
-                href="/SatvikTandon_Resume.pdf"
+                href="/SatvikTandon_Resume.pdf?v=2026-04"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 bg-zinc-100 text-zinc-900 rounded-lg font-medium hover:bg-zinc-200 transition-colors"
@@ -157,34 +157,22 @@ export default function Home() {
       <section id="projects" className="bg-zinc-900/50 py-20">
         <div className="max-w-5xl mx-auto px-6">
           <h3 className="text-3xl font-bold mb-8">Projects</h3>
-          <div className="grid md:grid-cols-2 gap-6">
-            {/* Tancode */}
-            <div className="bg-zinc-800/50 p-6 rounded-lg border border-zinc-700 hover:border-zinc-600 transition-colors">
-              <div className="flex justify-between items-start mb-3">
-                <h4 className="text-xl font-semibold">Tancode - AI Coding Agent</h4>
-                <span className="text-xs text-zinc-400">Oct 2025 - Present</span>
-              </div>
-              <p className="text-zinc-300 mb-4">
-                Built a full-stack AI coding agent enabling one-shot web application generation using Retrieval-Augmented Generation (RAG). 
-                Integrated Qdrant for vector storage and Google Gemini for embeddings, and I’m currently working on a scalable architecture.
-              </p>
-              <div className="flex gap-2 flex-wrap mb-3">
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">React</span>
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">TypeScript</span>
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Node.js</span>
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">RAG</span>
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Gemini</span>
-              </div>
-              <a href="https://github.com/satvik-tan/tancoder/tree/working" target="_blank" rel="noopener noreferrer" className="text-sm text-zinc-400 hover:text-zinc-200">
-                View on GitHub →
-              </a>
-            </div>
-
+          <div className="space-y-6">
             {/* AI Animation Generator */}
             <div className="bg-zinc-800/50 p-6 rounded-lg border border-zinc-700 hover:border-zinc-600 transition-colors">
               <div className="flex justify-between items-start mb-3">
                 <h4 className="text-xl font-semibold">AI-Powered 2D Animation Generator</h4>
                 <span className="text-xs text-zinc-400">May 2025</span>
+              </div>
+              <div className="mb-4 overflow-hidden rounded-md border border-zinc-700">
+                <Image
+                  src="/test1.gif"
+                  alt="AI Animation Generator preview"
+                  width={800}
+                  height={450}
+                  className="h-auto w-full object-cover"
+                  unoptimized
+                />
               </div>
               <p className="text-zinc-300 mb-4">
                 Developed a Python microservice using FastAPI to convert user prompts into executable Manim animation scripts. 
@@ -197,31 +185,70 @@ export default function Home() {
                 <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Docker</span>
                 <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Redis</span>
               </div>
-              <a href="https://github.com/satvik-tan/animation-generator/tree/v3" target="_blank" rel="noopener noreferrer" className="text-sm text-zinc-400 hover:text-zinc-200">
-                View on GitHub →
-              </a>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="https://manimation.satviktandon.dev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-2 rounded-md bg-zinc-100 text-zinc-900 text-sm font-medium hover:bg-zinc-200 transition-colors"
+                >
+                  Live Link
+                </a>
+                <a
+                  href="https://github.com/satvik-tan/animation-generator"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-2 rounded-md border border-zinc-600 text-zinc-200 text-sm font-medium hover:bg-zinc-700/50 transition-colors"
+                >
+                  GitHub
+                </a>
+              </div>
             </div>
 
-            {/* Shorty */}
-            <div className="bg-zinc-800/50 p-6 rounded-lg border border-zinc-700 hover:border-zinc-600 transition-colors">
-              <div className="flex justify-between items-start mb-3">
-                <h4 className="text-xl font-semibold">Shorty — URL Shortener</h4>
-                <span className="text-xs text-zinc-400">Sep 2025</span>
+            <div className="grid md:grid-cols-2 gap-6">
+              {/* Tancode */}
+              <div className="bg-zinc-800/50 p-6 rounded-lg border border-zinc-700 hover:border-zinc-600 transition-colors">
+                <div className="flex justify-between items-start mb-3">
+                  <h4 className="text-xl font-semibold">Tancode - AI Coding Agent</h4>
+                  <span className="text-xs text-zinc-400">Oct 2025 - Present</span>
+                </div>
+                <p className="text-zinc-300 mb-4">
+                  Built a full-stack AI coding agent enabling one-shot web application generation using Retrieval-Augmented Generation (RAG). 
+                  Integrated Qdrant for vector storage and Google Gemini for embeddings, and I’m currently working on a scalable architecture.
+                </p>
+                <div className="flex gap-2 flex-wrap mb-3">
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">React</span>
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">TypeScript</span>
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Node.js</span>
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">RAG</span>
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Gemini</span>
+                </div>
+                <a href="https://github.com/satvik-tan/tancoder/tree/working" target="_blank" rel="noopener noreferrer" className="text-sm text-zinc-400 hover:text-zinc-200">
+                  View on GitHub →
+                </a>
               </div>
-              <p className="text-zinc-300 mb-4">
-                Production-grade URL shortener built with Node.js, Express, React, PostgreSQL, Redis, and Clerk authentication.
-                Features include 7-character short codes, Redis caching for fast redirects, click tracking & analytics, and secure CRUD management with 200–400ms response times.
-              </p>
-              <div className="flex gap-2 flex-wrap mb-3">
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Node.js</span>
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Express</span>
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">PostgreSQL</span>
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Redis</span>
-                <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Clerk</span>
+
+              {/* Shorty */}
+              <div className="bg-zinc-800/50 p-6 rounded-lg border border-zinc-700 hover:border-zinc-600 transition-colors">
+                <div className="flex justify-between items-start mb-3">
+                  <h4 className="text-xl font-semibold">Shorty — URL Shortener</h4>
+                  <span className="text-xs text-zinc-400">Sep 2025</span>
+                </div>
+                <p className="text-zinc-300 mb-4">
+                  Production-grade URL shortener built with Node.js, Express, React, PostgreSQL, Redis, and Clerk authentication.
+                  Features include 7-character short codes, Redis caching for fast redirects, click tracking & analytics, and secure CRUD management with 200–400ms response times.
+                </p>
+                <div className="flex gap-2 flex-wrap mb-3">
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Node.js</span>
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Express</span>
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">PostgreSQL</span>
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Redis</span>
+                  <span className="text-xs px-2 py-1 bg-zinc-700 rounded">Clerk</span>
+                </div>
+                <a href="https://github.com/satvik-tan/shorty" target="_blank" rel="noopener noreferrer" className="text-sm text-zinc-400 hover:text-zinc-200">
+                  View on GitHub →
+                </a>
               </div>
-              <a href="https://github.com/satvik-tan/shorty" target="_blank" rel="noopener noreferrer" className="text-sm text-zinc-400 hover:text-zinc-200">
-                View on GitHub →
-              </a>
             </div>
           </div>
         </div>
@@ -282,12 +309,6 @@ export default function Home() {
                 <Image src="/icons/mark-github.svg" alt="GitHub" width={20} height={20} className="h-5 w-5" />
               </span>
               <span>GitHub</span>
-            </a>
-            <a href="tel:+919599523554" className="flex items-center gap-2 text-zinc-300 hover:text-zinc-100 transition-colors">
-              <span className="inline-flex items-center justify-center bg-white rounded-full p-1">
-                <Image src="/icons/phone.svg" alt="Phone" width={20} height={20} className="h-5 w-5" />
-              </span>
-              <span>+91 9599523554</span>
             </a>
           </div>
         </div>
